@@ -1,0 +1,7 @@
+{
+  "token": "ТОКЕН_ОТ_BOTFATHER",
+  "chat_id": "ТВОЙ_CHAT_ID",
+  "country": "ru",
+  "interval_minutes": 60,
+  "min_discount": 20
+}
